@@ -1,0 +1,27 @@
+{
+  "name": "Prosjektstyring",
+  "short_name": "Prosjekt",
+  "description": "Komplett prosjektstyringsløsning for bedrifter",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Prosjektoversikt",
+      "short_name": "Prosjekter",
+      "description": "Se alle prosjekter",
+      "url": "/"
+    }
+  ]
+}
